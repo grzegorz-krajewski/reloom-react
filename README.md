@@ -1,4 +1,4 @@
-# Reloom frontend v2
+# Reloom frontend v0.2.0
 
 More polished front-only version:
 - better welcome screen
